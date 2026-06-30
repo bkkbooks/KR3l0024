@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR3l0024/v1
+canonical_location: https://kanripo.org/bkk/KR3l0024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 賈氏譚錄
+  date: '2015-08-24 23:37:32.952669'
+  source:
+    repository: kanripo
+    path: KR3l0024
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:29596afce36f1614f504e39e05a4f462861c548c0227f768abb71de47e9f9019'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:8a2644a8801ea459a8e000998e17bd427311fc6213879851e2ce79471f555cff'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 444
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-3a
+    span:
+    - body
+    - 444
+    - 532
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-4a
+    span:
+    - body
+    - 532
+    - 2570
+  label: 賈氏譚録
+  type: section
+  level: 1
+hash: sha256:3da68c67351370198e586e87667a78e81fb123c1977937a6bdff2657ad37bd0b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

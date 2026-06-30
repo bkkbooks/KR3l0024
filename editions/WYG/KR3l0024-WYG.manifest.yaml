@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR3l0024/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3l0024/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 賈氏譚錄
+  date: '2015-08-24 23:37:32.952669'
+  source:
+    repository: kanripo
+    path: KR3l0024
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0024_000-WYG.yaml, hash: 'sha256:d41ac079c60b0bf0b85ac6f81b5b9ffcbae7833ccac2b0a7caff6ce33b2f7624'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000-WYG.markers.yaml, hash: 'sha256:60e0cba4c046a3a79a0f2e317ca79e31a9c808e70459901af7858a614553c23f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 444
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-3a
+    span:
+    - body
+    - 444
+    - 532
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0024_WYG_000-4a
+    span:
+    - body
+    - 532
+    - 2570
+  label: 賈氏譚録
+  type: section
+  level: 1
+hash: sha256:dcd3c97130c39eb21582cfde36662220af3e080530b747fdc8962233badb3cee
