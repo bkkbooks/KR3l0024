@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:29596afce36f1614f504e39e05a4f462861c548c0227f768abb71de47e9f9019'}
+  - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:ea2a807bcb87fb7123acfe442956056efcb11064ea0a92e6808ac8b36b0071fc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:8a2644a8801ea459a8e000998e17bd427311fc6213879851e2ce79471f555cff'}
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:602297ca8903bd001179e4b140ff731aa582b0dff6d3b96e9c8be6a78472001b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,7 +54,4 @@ table_of_contents:
   label: 賈氏譚録
   type: section
   level: 1
-hash: sha256:3da68c67351370198e586e87667a78e81fb123c1977937a6bdff2657ad37bd0b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:79e8aa82d0b8996abf27308f3ceb4db8155f020765f5df53a8bdb2571364b69d
