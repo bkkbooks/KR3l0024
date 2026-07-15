@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0024/v1
 canonical_location: https://kanripo.org/bkk/KR3l0024/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 賈氏譚錄
   date: '2015-08-24 23:37:32.952669'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:ea2a807bcb87fb7123acfe442956056efcb11064ea0a92e6808ac8b36b0071fc'}
+  - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:493e63c19cf900d813430cc699852bb0c21261aa5f64cdcd91aafec62e25d1f3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:602297ca8903bd001179e4b140ff731aa582b0dff6d3b96e9c8be6a78472001b'}
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:06a6a17a7c609db24b3b5b8bf5692032c95606ff809d25b95134f0a1711ad8f8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,4 +54,7 @@ table_of_contents:
   label: 賈氏譚録
   type: section
   level: 1
-hash: sha256:79e8aa82d0b8996abf27308f3ceb4db8155f020765f5df53a8bdb2571364b69d
+hash: sha256:c3ca3813bacba58952d997c81eaf4bb85a80fbbcfc14293835f978b2cd0f6129
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
