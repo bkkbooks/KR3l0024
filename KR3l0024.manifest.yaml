@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0024_000.yaml, hash: 'sha256:493e63c19cf900d813430cc699852bb0c21261aa5f64cdcd91aafec62e25d1f3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:06a6a17a7c609db24b3b5b8bf5692032c95606ff809d25b95134f0a1711ad8f8'}
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000.markers.yaml, hash: 'sha256:c0dbdaeba509bb9e9ad5b4605df6278668af2668c7508554813031deeed7e3b3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -54,7 +54,7 @@ table_of_contents:
   label: 賈氏譚録
   type: section
   level: 1
-hash: sha256:c3ca3813bacba58952d997c81eaf4bb85a80fbbcfc14293835f978b2cd0f6129
+hash: sha256:d43d0c6ecbdfef7268bf8c3d834e395a5f448b81b2976a18b4debd074cdf4286
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

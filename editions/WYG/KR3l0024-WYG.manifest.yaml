@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0024_000-WYG.yaml, hash: 'sha256:d41ac079c60b0bf0b85ac6f81b5b9ffcbae7833ccac2b0a7caff6ce33b2f7624'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0024_000-WYG.markers.yaml, hash: 'sha256:60e0cba4c046a3a79a0f2e317ca79e31a9c808e70459901af7858a614553c23f'}
+  - {seq: 0, role: markers, filename: assets/KR3l0024_000-WYG.markers.yaml, hash: 'sha256:990c858b5d57ae81ec1eff34362ae45cf521e81f005ef77f5e5ef9045202cc8a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -51,4 +51,4 @@ table_of_contents:
   label: 賈氏譚録
   type: section
   level: 1
-hash: sha256:dcd3c97130c39eb21582cfde36662220af3e080530b747fdc8962233badb3cee
+hash: sha256:f2fcf158d5a40135c7bd9545ff9299df48fc70f47ba19e038aad2ebf47865a12
